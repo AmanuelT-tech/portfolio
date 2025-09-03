@@ -1,0 +1,74 @@
+/* Container for the whole portfolio */
+.portfolio-container {
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  text-align: center;
+  background-color: #0c1820;
+  border-radius: 18px;
+  box-shadow: 0 4px 10px rgba(120, 19, 19, 0.1);
+}
+
+/* Profile Image */
+.profile-img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  display: block;
+  margin: 0 auto 20px;
+  box-shadow: 0 4px 10px rgba(131, 19, 19, 0.2);
+}
+
+/* Name and Title */
+.portfolio-container h1 {
+  margin-bottom: 5px;
+}
+.portfolio-container h2 {
+  color: #555;
+  margin-bottom: 20px;
+}
+
+/* Skills list */
+.skills-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+.skills-list li {
+  background: #24241f;
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+/* Links */
+.portfolio-container a {
+  text-decoration: none;
+  font-weight: bold;
+}
+.portfolio-container a.email {
+  color: #3f2f8a;
+}
+.portfolio-container a.linkedin {
+  color: #0077b5;
+}
+
+/* Button */
+.my-button {
+  padding: 10px 20px;
+  background-color: #4caf50;
+  color: #050505;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin: 10px 0;
+  font-weight: bold;
+}
+.my-button:hover {
+  background-color: #04ea10;
+}
